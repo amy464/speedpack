@@ -1,0 +1,6 @@
+# Ignore all downloaded skills except the ones we explicitly committed
+.agents/skills/*
+!.agents/skills/story-video
+
+# Ignore project-level Claude skills cache
+.claude/
